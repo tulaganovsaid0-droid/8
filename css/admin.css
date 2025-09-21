@@ -1,0 +1,162 @@
+.admin-wrapper {
+    border: 2px solid black;
+}
+
+.admin-wrapper {
+    padding: 65px 50px 37px 64px;
+    width: 650px;
+    margin: 100px auto;
+    border: 1px solid #DEDBDB;
+    border-radius: 50px;
+}
+
+.top-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 131px;
+}
+
+.left-header {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+
+.Space {
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 48px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #0E0D5D;
+
+}
+
+
+.buttons-ota-ona {
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 42px;
+    width: 533px;
+    background-color: #F5F5F5;
+    border-radius: 10px;
+}
+
+.otaOna {
+    padding: 15px 11px;
+    border: none;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 28px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    background-color: transparent;
+    color: #757575;
+
+}
+
+.oquvchi {
+    border-radius: 15px;
+    padding: 10px 0;
+    width: 255px;
+    background-color: white;
+    font-family: Inter;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 28px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #000;
+    border: none;
+}
+
+.lol {
+    font-family: Inter;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+
+.i{
+    display: flex;
+    
+}
+.g{
+    width: 533;
+height: 70;
+top: 607px;
+left: 459px;
+opacity: 1;
+border-radius: 20px;
+border-width: 1px;
+border: 1px solid #75757530
+}
+
+.f{
+    width: 533;
+height: 70;
+top: 716px;
+left: 459px;
+opacity: 1;
+border-radius: 20px;
+border-width: 1px;
+border: 1px solid #75757530
+}
+
+
+    .login-container {
+      width: 300px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    input {
+      padding: 12px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 14px;
+    }
+
+    .password-container {
+      position: relative;
+    }
+
+    .password-container input {
+      width: 100%;
+    }
+
+    .toggle-password {
+      position: absolute;
+      right: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      cursor: pointer;
+      color: #888;
+    }
+
+    .qr-login {
+      text-align: center;
+      color: #555;
+      font-size: 14px;
+    }
+
+    button {
+      background-color: #FFAFA0;
+      color: white;
+      padding: 12px;
+      border: none;
+      border-radius: 10px;
+      font-size: 14px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #ff988a;
+    }
